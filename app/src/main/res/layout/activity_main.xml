@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F4F4">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hotel UMG"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FF0000"
+            android:gravity="center"
+            android:padding="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Alquilar Habitaciones disponibles"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:textColor="#555555"
+            android:paddingBottom="20dp" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/habitacionindividual"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="10dp"/>
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Habitación Individual"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Incluye cama individual, baño privado, WiFi y televisión."
+                android:textSize="16sp"
+                android:textColor="#444444"
+                android:paddingTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Precio: Q250 por noche"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#0B7A3B"
+                android:paddingTop="8dp" />
+
+            <Button
+                android:id="@+id/btnIndividual"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Contactar"
+                android:backgroundTint="#930001"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/habitaciondobel"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Habitación Doble"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Incluye dos camas, baño privado, aire acondicionado, WiFi y televisión."
+                android:textSize="16sp"
+                android:textColor="#444444"
+                android:paddingTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Precio: Q400 por noche"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#0B7A3B"
+                android:paddingTop="8dp" />
+
+            <Button
+                android:id="@+id/btnDoble"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Contactar"
+                android:backgroundTint="#930001"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/suitefamiliar"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="10dp"/>
+
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Suite Familiar"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Incluye camas familiares, sala pequeña, baño privado, aire acondicionado, WiFi y desayuno."
+                android:textSize="16sp"
+                android:textColor="#444444"
+                android:paddingTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Precio: Q650 por noche"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#0B7A3B"
+                android:paddingTop="8dp" />
+
+            <Button
+                android:id="@+id/btnSuite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Contactar"
+                android:backgroundTint="#930001"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
